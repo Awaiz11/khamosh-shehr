@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ur-Latn">
+<head>
+<meta charset="utf-8">
+<title>Khamosh Shehr</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Lahore ki raat, zombies ki bheer aur chaar saathi. Urdu awaazon wali zombie shooting game, seedha browser mein, bilkul muft.">
+<meta name="theme-color" content="#0a0d10">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Khamosh Shehr: Lahore ki zombie game">
+<meta property="og:description" content="Aawaiz aur us ke teen saathiyon ke saath raat guzaro. 6 missions, survival aur Urdu awaazein. Browser mein khelo, kuch download nahi karna.">
+<meta property="og:image" content="https://khamosh-shehr.vercel.app/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://khamosh-shehr.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<canvas id="c" aria-label="Game view"></canvas>
+
+<div id="hud" hidden>
+  <div id="marks"></div>
+  <div id="dmg"></div>
+  <div id="cross"><i></i><i></i><i></i><i></i><b></b><s></s></div>
+  <div id="scope" hidden></div>
+  <div id="obj"><p id="objt"></p><div id="timer" hidden><span></span><em></em><div><i></i></div></div></div>
+  <div id="feed"></div>
+  <div id="banner"><h2></h2><p></p></div>
+  <div id="prompt" hidden><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19"/><circle id="ring" cx="22" cy="22" r="19"/></svg><kbd>E</kbd><span></span></div>
+  <div id="subs"></div>
+  <div id="hint"></div>
+  <div id="tut"></div>
+  <div id="team"></div>
+  <div id="inv"><div id="ammo"><b></b><span></span></div><div id="slots"></div></div>
+  <div id="fps" hidden></div>
+</div>
+<div id="cine"></div>
+
+<div id="touch">
+  <div id="stick"><div id="nub"></div></div>
+  <button data-t="fire" class="big">Fire</button><button data-t="shove">Dhakka</button><button data-t="use" id="tuse">Uthao</button><button data-t="jump">Kood</button><button data-t="reload">Reload</button><button data-t="swap">Gun</button><button data-t="crouch">Jhuko</button><button data-t="torch">Torch</button><button data-t="thr">Bomb</button><button data-t="med">Patti</button><button data-t="pill">Chai</button><button data-t="zoom">Zoom</button><button data-t="pause">II</button>
+</div>
+
+<main id="ui">
+  <section id="s-title" class="scr on">
+    <div class="art"></div>
+    <div class="lock">
+      <h1 lang="ur" dir="rtl">خاموش شہر</h1>
+      <p class="lat">Khamosh Shehr</p>
+      <svg class="patti" viewBox="0 0 520 26" preserveAspectRatio="none" aria-hidden="true"><use href="#patti"/></svg>
+    </div>
+    <nav id="menu"></nav>
+    <p class="foot">Headphones laga lo. Raat lambi hai.</p>
+  </section>
+  <section id="s-pick" class="scr"><header><button class="back" data-go="title">Wapas</button><h2>Mission chuno</h2><div class="seg" id="diff" role="radiogroup" aria-label="Mushkil kitni ho"></div></header><div id="cards"></div><p id="diffn"></p></section>
+  <section id="s-load" class="scr"><div class="art"></div><div class="box"><p class="no"></p><h2></h2><p class="sub"></p><div class="bar"><i></i></div><p class="tip"></p><button id="go" hidden>Shuru karo</button></div></section>
+  <section id="s-pause" class="scr dim"><div class="box"><h2>Ruk gaye</h2><nav></nav></div></section>
+  <section id="s-set" class="scr dim"><header><button class="back" data-go="back">Wapas</button><h2>Settings</h2></header><div id="sets"></div></section>
+  <section id="s-keys" class="scr dim"><header><button class="back" data-go="back">Wapas</button><h2>Kaise khelein</h2></header><div id="keys"></div></section>
+  <section id="s-cred" class="scr dim"><header><button class="back" data-go="title">Wapas</button><h2>Credits</h2></header><div id="cred"></div></section>
+  <section id="s-end" class="scr"><div class="art"></div><div class="box"><p class="no"></p><h2></h2><p class="sub"></p><table></table><nav></nav></div></section>
+  <section id="s-fail" class="scr dim"><div class="box"><h2>Sab khatam</h2><p class="sub"></p><nav></nav></div></section>
+</main>
+<div id="mute" hidden>Awaaz band hai. Kholne ke liye M dabao.</div>
+<div id="turn"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="20" y="6" width="24" height="44" rx="4"/><path d="M8 44a26 26 0 0 0 14 14M8 44l-2 8M8 44l8 1"/></svg><p>Phone ko lita kar pakro, phir maza aayega.</p></div>
+<div id="err" hidden></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <pattern id="pp" width="40" height="26" patternUnits="userSpaceOnUse"><rect width="40" height="26" fill="#c22a1e"/><path d="M0 13 10 3l10 10-10 10z" fill="#ffb01f"/><path d="M4 13l6-6 6 6-6 6z" fill="#0f8f86"/><circle cx="10" cy="13" r="2.2" fill="#fff3d6"/><circle cx="30" cy="13" r="6" fill="#fff3d6"/><circle cx="30" cy="13" r="3.4" fill="#1d6fb8"/><path d="M0 0h40v2.4H0zM0 23.6h40V26H0z" fill="#fff3d6"/><path d="M20 2.4l5 4 5-4zM20 23.6l5-4 5 4z" fill="#0f8f86"/></pattern>
+  <symbol id="patti" viewBox="0 0 520 26" preserveAspectRatio="none"><rect width="520" height="26" fill="url(#pp)"/></symbol>
+</defs></svg>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
