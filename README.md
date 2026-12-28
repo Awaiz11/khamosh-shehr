@@ -2,7 +2,12 @@
 
 A first-person co-op zombie shooter set in Lahore at night, played straight in the browser with Urdu voices. Six story missions, a survival mode, three AI teammates and six special infected.
 
-Plain HTML, CSS and JavaScript modules on raw WebGL2: no build step and no libraries. Serve the folder with any static server and open `index.html`.
+Plain HTML, CSS and JavaScript modules on raw WebGL2, with no libraries. The game files are packed in `pack/`; Vercel unpacks them when it builds. To run it on your own machine:
+
+```
+mkdir public && cat pack/game.tar.gz.* | tar xz -C public
+cd public && python3 -m http.server
+```
 
 ## Controls
 
