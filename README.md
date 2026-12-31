@@ -27,8 +27,11 @@ Phones get on-screen buttons.
 - MakeHuman community: human models, hands and clothes (CC0)
 - Motion capture: the data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
 - Poly Haven: some textures (CC0)
-- The Free Firearm Sound Library (Ben Jaszczak et al., Still North Media): gunshot recordings (CC0)
-- GunLib by Deases and the Freesound recordists it lists (serøutōnin--deprivəd, TheRichardGamer, lumikon, GFL7, LeMudCrab, areniporgen and others): shots and reload recordings (CC0)
+- Weapons, CC BY 4.0, repainted and re-fitted for this game: "M1911 pistol" by egorbelous; "MP5 Submachine Gun" by Rotuma; "FPS Arms remington (shotgun)" by ccransh with the 870 by tris09; "M24 Bounty Hunter Sniper Rifle" by Naudaff3D (all on Sketchfab, https://creativecommons.org/licenses/by/4.0/)
+- AK-47: the Operation Steel Tide mesh by AetherRadar and its sources (nisu, taradavies, Quaternius), MIT / CC0. The rifles, pistol and shotgun came by way of the IRONLINE project by Kwuang Tang (MIT)
+- Hands: WebXR Input Profiles generic hand (Immersive Web, MIT) with the skin photographs of Hafnia Hands by Henning Pohl and Aske Mottelson (MIT)
+- The Free Firearm Sound Library (Ben Jaszczak et al., Still North Media): every gunshot and every reload sound, from field recordings of an AK-47, 1911, Swedish K, PPSh, Winchester Model 12, Benelli Nova, Charles Daly, Tikka T3 and Mosin Nagant (CC0)
+- GunLib by Deases and the Freesound recordists it lists: weapon handling sounds (CC0)
 - rubberduck, lavender.pet, Ben Burnes, HOA, Kenney, OpenGameArt and Freesound contributors: creature, horror and other sound recordings (CC0)
 - Supertonic 3 (Supertone Inc., OpenRAIL-M): the characters' voices. They are computer generated, not recordings of real people
 - Lalezar, Barlow Condensed and the signboard fonts: SIL Open Font License
