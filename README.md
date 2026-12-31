@@ -17,10 +17,14 @@ cd public && python3 -m http.server
 | Left click, right click | Shoot, shove |
 | R, E, F | Reload, use, torch |
 | 1 to 5 | Weapons, bomb, first aid, pills |
-| Shift, Ctrl, Space | Run, crouch, jump |
+| Shift, Ctrl, Space | Run, crouch, jump (hold Space to bunny hop) |
 | M, Esc | Sound, pause |
 
 Phones get on-screen buttons.
+
+## Story
+
+Short in-game films tell the story: how it began, and what Aawaiz finds out in missions 1 to 3. Voices are in Urdu; menus, objectives and subtitles are in English.
 
 ## Credits
 
