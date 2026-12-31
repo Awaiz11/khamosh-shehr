@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0a0d10">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Khamosh Shehr: The Silent City">
-<meta property="og:description" content="Survive the night with Aawaiz and his three friends. 6 missions, survival mode, Urdu voices and English subtitles. Plays in the browser, nothing to download.">
+<meta property="og:description" content="Survive the night with Aawaiz and his three friends. 12 missions, two endings, a survival mode, Urdu voices and English subtitles. Plays in the browser, nothing to download.">
 <meta property="og:image" content="https://khamosh-shehr.vercel.app/img/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -42,7 +42,15 @@
 
 <div id="touch">
   <div id="stick"><div id="nub"></div></div>
-  <button data-t="fire" class="big">Fire</button><button data-t="shove">Shove</button><button data-t="use" id="tuse">Take</button><button data-t="jump">Jump</button><button data-t="reload">Reload</button><button data-t="swap">Gun</button><button data-t="crouch">Crouch</button><button data-t="torch">Torch</button><button data-t="thr">Bomb</button><button data-t="med">Heal</button><button data-t="pill">Pills</button><button data-t="zoom">Zoom</button><button data-t="pause">II</button>
+  <button data-t="fire" aria-label="Fire" class="big"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.2"/><path d="M12 2.6v5M12 16.4v5M2.6 12h5M16.4 12h5"/></svg></button>
+  <button data-t="jump" aria-label="Jump"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 14.5 12 6l6.5 6.5M5.5 20 12 13.5l6.5 6.5"/></svg></button>
+  <button data-t="crouch" aria-label="Crouch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5 12 11.5 18.5 5M5.5 11.5 12 18l6.5-6.5"/></svg></button>
+  <button data-t="shove" aria-label="Shove"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12.5V6.2a1.4 1.4 0 0 1 2.8 0V11m0-5.6a1.4 1.4 0 0 1 2.8 0V11m0-4.4a1.4 1.4 0 0 1 2.8 0v6.9c0 4-2.300 6.500-5.600 6.500-3.100 0-4.500-1.500-6.600-5.200-.9-1.600.9-2.700 2-1.400L8 14.500"/></svg></button>
+  <button data-t="use" aria-label="Take or use" id="tuse" class="ctx"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500v11M7.500 10.500 12 15l4.500-4.500M4.500 15.500v3.700c0 .8.500 1.300 1.300 1.300h12.400c.8 0 1.300-.5 1.300-1.300v-3.700"/></svg></button>
+  <button data-t="zoom" aria-label="Zoom" id="tzoom" class="ctx"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6"/><path d="m15 15 5.500 5.500M8 10.500h5M10.500 8v5"/></svg></button>
+  <button data-t="torch" aria-label="Torch" class="sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.500 3.500h7l-1.700 6v10.200c0 .5-.3.800-.8.800h-2c-.5 0-.8-.3-.8-.8V9.500zM8.900 6.500h6.200M12 12v2"/></svg></button>
+  <button data-t="pause" aria-label="Pause" class="sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.500 6v12M15.500 6v12"/></svg></button>
+  <div id="tbar"><button data-t="pill" class="it" aria-label="Pills" hidden><i></i></button><button data-t="med" class="it" aria-label="First aid" hidden><i></i></button><button data-t="thr" class="it" aria-label="Throw the bomb" hidden><i></i></button><button data-t="swap" class="gun" aria-label="Change gun"><i></i></button><button data-t="reload" class="am" aria-label="Reload"><b></b><span></span></button></div>
 </div>
 
 <main id="ui">

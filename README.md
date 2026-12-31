@@ -1,6 +1,6 @@
 # Khamosh Shehr
 
-A first-person co-op zombie shooter set in Lahore at night, played straight in the browser with Urdu voices. Six story missions, a survival mode, three AI teammates and six special infected.
+A first-person co-op zombie shooter set in Lahore at night, played straight in the browser with Urdu voices. Twelve story missions with two endings, a survival mode, three AI teammates and six special infected.
 
 Plain HTML, CSS and JavaScript modules on raw WebGL2, with no libraries. The game files are packed in `pack/`; Vercel unpacks them when it builds. To run it on your own machine:
 
@@ -24,7 +24,7 @@ Phones get on-screen buttons.
 
 ## Story
 
-Short in-game films tell the story: how it began, and what Aawaiz finds out in missions 1 to 3. Voices are in Urdu; menus, objectives and subtitles are in English.
+Short in-game films tell the story across twelve missions: how the city fell silent, what Aawaiz has forgotten, who the crying girl is, and one last choice with two endings. In the prison the guns are gone and every standing footstep wakes the sleepers. Voices are in Urdu; menus, objectives and subtitles are in English.
 
 ## Credits
 
