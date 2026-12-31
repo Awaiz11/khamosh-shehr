@@ -24,11 +24,13 @@ Phones get on-screen buttons.
 
 ## Credits
 
-- MakeHuman community: human models and clothes (CC0)
+- MakeHuman community: human models, hands and clothes (CC0)
 - Motion capture: the data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
 - Poly Haven: some textures (CC0)
-- Kenney, OpenGameArt and Freesound contributors: sound recordings (CC0)
-- Piper (Urdu voice "fasih", MIT) and Kokoro (Apache 2.0): voices
+- The Free Firearm Sound Library (Ben Jaszczak et al., Still North Media): gunshot recordings (CC0)
+- GunLib by Deases and the Freesound recordists it lists (serøutōnin--deprivəd, TheRichardGamer, lumikon, GFL7, LeMudCrab, areniporgen and others): shots and reload recordings (CC0)
+- rubberduck, lavender.pet, Ben Burnes, HOA, Kenney, OpenGameArt and Freesound contributors: creature, horror and other sound recordings (CC0)
+- Supertonic 3 (Supertone Inc., OpenRAIL-M): the characters' voices. They are computer generated, not recordings of real people
 - Lalezar, Barlow Condensed and the signboard fonts: SIL Open Font License
 
 All places and people are fictional.
